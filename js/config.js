@@ -44,7 +44,7 @@ window.SITE_CONFIG = {
      While both "youtube" and "file" are empty, the section shows the picture
      without a play button. */
   video: {
-    youtube: "",
+    youtube: "https://www.youtube.com/watch?v=1-CEfGe2bFI",
     file: "",
     poster: "assets/img/video-poster.svg",
     caption: ""
