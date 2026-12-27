@@ -2267,3 +2267,102 @@ mark.todo { padding: 0 .3em; border-radius: .25em; background: #fef08a; color: #
     animation: none !important;
   }
 }
+
+
+/* AI AUTOMATION — MATCH EXISTING SERVICE VISUAL THEME */
+
+.ai-flow-visual {
+  max-width: 27rem;
+  color: var(--gray-700);
+}
+
+.ai-flow-canvas {
+  padding-top: 1.375rem;
+  padding-bottom: 1.375rem;
+  background: #fff;
+  border: 1px solid var(--gray-200);
+  box-shadow: 0 20px 45px rgba(16,24,40,.12);
+}
+
+.ai-flow-status,
+.ai-flow-id {
+  color: var(--gray-600);
+}
+
+.ai-flow-status i {
+  background: #16a34a;
+  box-shadow: none;
+}
+
+.ai-flow-source {
+  background: var(--brand-50);
+  border-color: var(--brand-100);
+  color: var(--gray-900);
+}
+
+.ai-flow-source small,
+.ai-flow-node small,
+.ai-flow-result small {
+  color: var(--gray-600);
+}
+
+.ai-flow-icon,
+.ai-flow-node-icon {
+  background: var(--brand-100);
+  color: var(--brand-700);
+}
+
+.ai-flow-arrow {
+  color: var(--brand-600);
+}
+
+.ai-flow-connector span {
+  background: var(--brand-300);
+}
+
+.ai-flow-brain {
+  background: linear-gradient(120deg,var(--brand-600),var(--brand-800));
+  border-color: var(--brand-500);
+  box-shadow: 0 8px 22px rgba(21,93,252,.18);
+}
+
+.ai-flow-brain-copy small,
+.ai-flow-brain-copy p {
+  color: #fff;
+}
+
+.ai-flow-pulse {
+  border-color: var(--brand-300);
+}
+
+.ai-flow-branch-line {
+  border-color: var(--brand-300);
+}
+
+.ai-flow-node {
+  background: linear-gradient(145deg,#fff,var(--brand-50));
+  border-color: var(--brand-100);
+  color: var(--gray-900);
+}
+
+.ai-flow-result {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.ai-flow-result-check {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.ai-flow-result-tag {
+  color: #15803d;
+}
+
+.ai-flow-caption {
+  color: var(--gray-600);
+}
+
+.ai-flow-caption strong {
+  color: var(--gray-900);
+}
